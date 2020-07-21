@@ -19,10 +19,10 @@ export default {
     ProjectName: "Project",
 
     // Referenced as needed
-    ProjectDescription: "Created using the gd-sprest-bs library.",
+    ProjectDescription: "Created using the gd-sprest library.",
 
     // Referenced by the src/cfg.ts to set the content editor webpart link url
-    SolutionUrl: "/sites/dev/siteassets/sprest-bs-starter/index.html"
+    SolutionUrl: "/sites/dev/siteassets/sprest-starter/index.html"
 }
 ```
 

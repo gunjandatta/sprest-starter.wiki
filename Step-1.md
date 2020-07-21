@@ -2,7 +2,7 @@
 
 ### Overview
 
-This starter solution will contain all of the basic libraries and build configuration files for creating SharePoint solutions utilizing the BootStrap library included in the [gd-sprest-bs](https://github.com/gunjandatta/sprest-bs) library.
+This starter solution will contain all of the basic libraries and build configuration files for creating SharePoint solutions.
 
 ### Configuration
 
